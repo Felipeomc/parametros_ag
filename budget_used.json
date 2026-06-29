@@ -1,0 +1,25 @@
+{
+  "max_initial_configs": 12,
+  "stage_1_seeds": [
+    1
+  ],
+  "stage_2_seeds": [
+    1
+  ],
+  "stage_3_seeds": [],
+  "final_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stage_1_train_projects": 5,
+  "keep_stage_1": 0.5,
+  "keep_stage_2": 0.4,
+  "keep_stage_3": 0.3,
+  "elites_stage_1": 3,
+  "elites_stage_2": 2,
+  "neighbors_per_elite_stage_1": 1,
+  "neighbors_per_elite_stage_2": 1
+}

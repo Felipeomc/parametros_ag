@@ -1,0 +1,48 @@
+CONFIGURAÇÃO AUTOMÁTICA DO GA — ADAPTIVE RACING
+======================================================================
+
+Método: racing adaptativo inspirado em Iterated Racing.
+Sem OFAT e sem Random Search puro.
+Critério de seleção: ranking médio por projeto, fitness médio, estabilidade e tempo.
+
+Melhor configuração:
+  population_size: 150
+  generations: 200
+  elitism_count: 3
+  mutation_rate: 0.005
+  crossover_rate: 1.0
+  stable_gens: 20
+  crossover_operator: ccc
+
+Comparação contra baseline no conjunto de teste:
+  best_config_id: C_30c07d836ad0
+  baseline_config_id: C_a993a067ba33
+  n_best_runs: 145
+  n_baseline_runs: 145
+  best_mean_fitness: 0.74288677
+  baseline_mean_fitness: 0.6652441048275862
+  absolute_gain: 0.0776426651724138
+  relative_gain_percent: 11.671304504462576
+  best_std_fitness: 0.07134329527462421
+  baseline_std_fitness: 0.07485005871380469
+  paired_wins: 127
+  paired_losses: 17
+  paired_ties: 1
+  paired_mean_diff: 0.0776426651724138
+  sign_test_p_value: 5.348578814705368e-22
+  cliffs_delta: 0.555909631391201
+
+Orçamento utilizado:
+  max_initial_configs: 12
+  stage_1_seeds: 1 seeds (1..1)
+  stage_2_seeds: 1 seeds (1..1)
+  stage_3_seeds: []
+  final_seeds: 5 seeds (1..5)
+  stage_1_train_projects: 5
+  keep_stage_1: 0.5
+  keep_stage_2: 0.4
+  keep_stage_3: 0.3
+  elites_stage_1: 3
+  elites_stage_2: 2
+  neighbors_per_elite_stage_1: 1
+  neighbors_per_elite_stage_2: 1

@@ -1,0 +1,18 @@
+{
+  "best_config_id": "C_30c07d836ad0",
+  "baseline_config_id": "C_a993a067ba33",
+  "n_best_runs": 145,
+  "n_baseline_runs": 145,
+  "best_mean_fitness": 0.74288677,
+  "baseline_mean_fitness": 0.6652441048275862,
+  "absolute_gain": 0.0776426651724138,
+  "relative_gain_percent": 11.671304504462576,
+  "best_std_fitness": 0.07134329527462421,
+  "baseline_std_fitness": 0.07485005871380469,
+  "paired_wins": 127,
+  "paired_losses": 17,
+  "paired_ties": 1,
+  "paired_mean_diff": 0.0776426651724138,
+  "sign_test_p_value": 5.348578814705368e-22,
+  "cliffs_delta": 0.555909631391201
+}

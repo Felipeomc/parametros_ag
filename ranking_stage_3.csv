@@ -1,0 +1,4 @@
+position,config_id,mean_rank,mean_fitness,std_fitness,mean_time,mean_gens,n_runs,population_size,generations,elitism_count,mutation_rate,crossover_rate,stable_gens,crossover_operator
+1,C_30c07d836ad0,3.291045,0.74908567,0.06159048,56.379803,65.798507,134,150,200,3,0.005,1.0,20,ccc
+2,C_392ee5e582e0,3.537313,0.74743304,0.06623907,48.836593,66.977612,134,150,200,3,0.01,1.0,20,ccc
+3,C_48f74d504cf7,4.58209,0.72688861,0.06138077,37.267385,67.783582,134,100,200,2,0.05,1.0,20,ccc

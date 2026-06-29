@@ -1,0 +1,9 @@
+{
+  "population_size": 150,
+  "generations": 200,
+  "elitism_count": 3,
+  "mutation_rate": 0.005,
+  "crossover_rate": 1.0,
+  "stable_gens": 20,
+  "crossover_operator": "ccc"
+}
